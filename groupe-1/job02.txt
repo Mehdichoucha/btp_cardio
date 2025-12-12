@@ -1,3 +1,0 @@
-touch yolo3.md
-chmod 0253 yolo3.md
-ls -l
