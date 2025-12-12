@@ -1,0 +1,5 @@
+mkdir test0
+touch test1
+chmod 741 test1
+ln -s test0 test2
+als -l
